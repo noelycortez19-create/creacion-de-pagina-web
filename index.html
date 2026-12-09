@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Dulce Rincón - Postres</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+    <h1>Dulce Rincón</h1>
+    <nav>
+    <a href="#postres">Postres</a>
+    <a href="#carrito">Carrito</a>
+    <a href="#guardados">Guardados</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="intro">
+    <h2>Postres y porciones del día</h2>
+    <p>Preparados cada día con ingredientes frescos, aquí puedes revisar cuántas porciones quedan de cada postre, ver su precio al instante y armar tu pedido a tu gusto.</p>
+    <img
+        src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+        alt="Vitrina de postres"
+    />
+    </section>
+
+    <section id="postres" class="seccion">
+    <h2>CATALOGO</h2>
+    <input type="search" id="buscador"
+    class="buscador" placeholder="Buscar postre (ej. tarta, fresa, tarta de chocolate, brownie)..."/>
+    <div id="lista-postres" class="grid"></div>
+    </section>
+
+    <section id="carrito" class="seccion">
+    <h2>CARRITO</h2>
+    <ul id="lista-carrito" class="lista-carrito"></ul>
+    <p class="total">Total: <strong id="total-carrito">$0.00</strong></p>
+
+    <form id="form-pedido" class="form-pedido">
+    <input type="text" id="cliente" placeholder="Tu nombre" required />
+    <button type="submit" class="btn">Guardar pedido</button>
+    </form>
+    </section>
+
+    <section id="guardados" class="seccion">
+    <h2>PEDIDOS GUARDADOS</h2>
+    <div id="lista-guardados" class="grid"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>encuentra tu postre favorito en Dulce Rincón</p>
+    <p>San Lorenzo, Esmeraldas</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
